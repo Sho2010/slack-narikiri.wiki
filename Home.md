@@ -1,1 +1,1 @@
-Welcome to the slack-narikiri wiki!
+![slash-command-setting](https://github.com/sho2010/slack-narikiri/wiki/images/deploy.png)
